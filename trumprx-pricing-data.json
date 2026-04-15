@@ -1,0 +1,260 @@
+[
+  {
+    "name": "Cetrotide",
+    "trumprx_price": 22.50,
+    "original_price": 316.12,
+    "discount_percent": 93
+  },
+  {
+    "name": "Wegovy Pill",
+    "trumprx_price": 149.00,
+    "original_price": 1349.02,
+    "discount_percent": 89
+  },
+  {
+    "name": "Bevespi",
+    "trumprx_price": 51.00,
+    "original_price": 458.05,
+    "discount_percent": 89
+  },
+  {
+    "name": "Wegovy Pen",
+    "trumprx_price": 199.00,
+    "original_price": 1349.02,
+    "discount_percent": 85
+  },
+  {
+    "name": "Duavee",
+    "trumprx_price": 30.30,
+    "original_price": 202.00,
+    "discount_percent": 85
+  },
+  {
+    "name": "Toviaz",
+    "trumprx_price": 43.50,
+    "original_price": 290.00,
+    "discount_percent": 85
+  },
+  {
+    "name": "Gonal F",
+    "trumprx_price": 168.00,
+    "original_price": 966.04,
+    "discount_percent": 83
+  },
+  {
+    "name": "Ozempic Pen",
+    "trumprx_price": 199.00,
+    "original_price": 1027.51,
+    "discount_percent": 81
+  },
+  {
+    "name": "Eucrisa",
+    "trumprx_price": 158.48,
+    "original_price": 792.40,
+    "discount_percent": 80
+  },
+  {
+    "name": "Zepbound",
+    "trumprx_price": 299.00,
+    "original_price": 1087.00,
+    "discount_percent": 72
+  },
+  {
+    "name": "Xigduo XR",
+    "trumprx_price": 181.59,
+    "original_price": 599.72,
+    "discount_percent": 70
+  },
+  {
+    "name": "Ovidrel",
+    "trumprx_price": 84.00,
+    "original_price": 251.84,
+    "discount_percent": 67
+  },
+  {
+    "name": "Prempro",
+    "trumprx_price": 98.84,
+    "original_price": 254.30,
+    "discount_percent": 61
+  },
+  {
+    "name": "Airsupra",
+    "trumprx_price": 201.00,
+    "original_price": 503.93,
+    "discount_percent": 60
+  },
+  {
+    "name": "Abrilada",
+    "trumprx_price": 207.60,
+    "original_price": 519.00,
+    "discount_percent": 60
+  },
+  {
+    "name": "Genotropin",
+    "trumprx_price": 89.67,
+    "original_price": 224.14,
+    "discount_percent": 60
+  },
+  {
+    "name": "Estring",
+    "trumprx_price": 249.00,
+    "original_price": 577.18,
+    "discount_percent": 57
+  },
+  {
+    "name": "Protonix",
+    "trumprx_price": 200.10,
+    "original_price": 447.28,
+    "discount_percent": 55
+  },
+  {
+    "name": "Premarin",
+    "trumprx_price": 99.00,
+    "original_price": 217.86,
+    "discount_percent": 55
+  },
+  {
+    "name": "Pristiq",
+    "trumprx_price": 200.10,
+    "original_price": 435.00,
+    "discount_percent": 54
+  },
+  {
+    "name": "Xeljanz",
+    "trumprx_price": 1518.00,
+    "original_price": 3204.00,
+    "discount_percent": 53
+  },
+  {
+    "name": "Farxiga",
+    "trumprx_price": 181.59,
+    "original_price": 377.82,
+    "discount_percent": 52
+  },
+  {
+    "name": "Levoxyl",
+    "trumprx_price": 35.10,
+    "original_price": 72.00,
+    "discount_percent": 51
+  },
+  {
+    "name": "Cortef",
+    "trumprx_price": 45.00,
+    "original_price": 91.80,
+    "discount_percent": 51
+  },
+  {
+    "name": "Colestid",
+    "trumprx_price": 67.20,
+    "original_price": 135.60,
+    "discount_percent": 50
+  },
+  {
+    "name": "Zarontin",
+    "trumprx_price": 71.10,
+    "original_price": 143.46,
+    "discount_percent": 50
+  },
+  {
+    "name": "Chantix",
+    "trumprx_price": 94.34,
+    "original_price": 189.74,
+    "discount_percent": 50
+  },
+  {
+    "name": "Ngenla",
+    "trumprx_price": 2217.00,
+    "original_price": 4434.20,
+    "discount_percent": 50
+  },
+  {
+    "name": "Nicotrol",
+    "trumprx_price": 271.16,
+    "original_price": 542.34,
+    "discount_percent": 50
+  },
+  {
+    "name": "Cytomel",
+    "trumprx_price": 6.00,
+    "original_price": 12.00,
+    "discount_percent": 50
+  },
+  {
+    "name": "Diflucan",
+    "trumprx_price": 14.06,
+    "original_price": 28.12,
+    "discount_percent": 50
+  },
+  {
+    "name": "Lopid",
+    "trumprx_price": 39.60,
+    "original_price": 79.20,
+    "discount_percent": 50
+  },
+  {
+    "name": "Medrol",
+    "trumprx_price": 3.15,
+    "original_price": 6.30,
+    "discount_percent": 50
+  },
+  {
+    "name": "Premarin Vaginal Cream",
+    "trumprx_price": 236.65,
+    "original_price": 473.30,
+    "discount_percent": 50
+  },
+  {
+    "name": "Tikosyn",
+    "trumprx_price": 336.00,
+    "original_price": 672.00,
+    "discount_percent": 50
+  },
+  {
+    "name": "Vfend",
+    "trumprx_price": 306.98,
+    "original_price": 613.96,
+    "discount_percent": 50
+  },
+  {
+    "name": "Viracept",
+    "trumprx_price": 607.20,
+    "original_price": 1214.40,
+    "discount_percent": 50
+  },
+  {
+    "name": "Zyvox",
+    "trumprx_price": 122.74,
+    "original_price": 245.48,
+    "discount_percent": 50
+  },
+  {
+    "name": "Azulfidine",
+    "trumprx_price": 99.60,
+    "original_price": 199.20,
+    "discount_percent": 50
+  },
+  {
+    "name": "Azulfidine En Tabs",
+    "trumprx_price": 130.80,
+    "original_price": 261.60,
+    "discount_percent": 50
+  },
+  {
+    "name": "Cleocin",
+    "trumprx_price": 36.56,
+    "original_price": 73.12,
+    "discount_percent": 50
+  },
+  {
+    "name": "Zavzpret",
+    "trumprx_price": 594.84,
+    "original_price": 1189.65,
+    "discount_percent": 50
+  },
+  {
+    "name": "Insulin Lispro",
+    "trumprx_price": 25.00,
+    "original_price": null,
+    "discount_percent": null
+  }
+]

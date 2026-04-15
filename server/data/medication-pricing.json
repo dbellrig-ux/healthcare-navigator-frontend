@@ -1,0 +1,172 @@
+[
+  {
+    "name": "Metformin",
+    "dosage": "1000mg",
+    "form": "Tablet",
+    "quantity": 30,
+    "prices": {
+      "costplus": 5.57,
+      "goodrx": 12.99,
+      "trumprx": 8.50,
+      "retail": 39.90
+    },
+    "savings": {
+      "costplus": 34.33,
+      "goodrx": 26.91,
+      "trumprx": 31.40
+    }
+  },
+  {
+    "name": "Lisinopril",
+    "dosage": "20mg",
+    "form": "Tablet",
+    "quantity": 30,
+    "prices": {
+      "costplus": 4.20,
+      "goodrx": 9.50,
+      "trumprx": 6.75,
+      "retail": 28.00
+    },
+    "savings": {
+      "costplus": 23.80,
+      "goodrx": 18.50,
+      "trumprx": 21.25
+    }
+  },
+  {
+    "name": "Atorvastatin",
+    "dosage": "40mg",
+    "form": "Tablet",
+    "quantity": 30,
+    "prices": {
+      "costplus": 5.74,
+      "goodrx": 15.49,
+      "trumprx": 11.20,
+      "retail": 66.60
+    },
+    "savings": {
+      "costplus": 60.86,
+      "goodrx": 51.11,
+      "trumprx": 55.40
+    }
+  },
+  {
+    "name": "Amlodipine",
+    "dosage": "10mg",
+    "form": "Tablet",
+    "quantity": 30,
+    "prices": {
+      "costplus": 3.85,
+      "goodrx": 8.99,
+      "trumprx": 5.90,
+      "retail": 24.50
+    },
+    "savings": {
+      "costplus": 20.65,
+      "goodrx": 15.51,
+      "trumprx": 18.60
+    }
+  },
+  {
+    "name": "Ozempic Pen",
+    "dosage": "1mg",
+    "form": "Pen",
+    "quantity": 1,
+    "prices": {
+      "costplus": 299.00,
+      "goodrx": 899.99,
+      "trumprx": 199.00,
+      "retail": 1027.51
+    },
+    "savings": {
+      "costplus": 728.51,
+      "goodrx": 127.52,
+      "trumprx": 828.51
+    }
+  },
+  {
+    "name": "Wegovy Pill",
+    "dosage": "2.4mg",
+    "form": "Tablet",
+    "quantity": 30,
+    "prices": {
+      "costplus": 189.99,
+      "goodrx": 599.99,
+      "trumprx": 149.00,
+      "retail": 1349.02
+    },
+    "savings": {
+      "costplus": 1159.03,
+      "goodrx": 749.03,
+      "trumprx": 1200.02
+    }
+  },
+  {
+    "name": "Zepbound",
+    "dosage": "2.4mg",
+    "form": "Pen",
+    "quantity": 1,
+    "prices": {
+      "costplus": 349.99,
+      "goodrx": 799.99,
+      "trumprx": 299.00,
+      "retail": 1087.00
+    },
+    "savings": {
+      "costplus": 737.01,
+      "goodrx": 287.01,
+      "trumprx": 788.00
+    }
+  },
+  {
+    "name": "Xigduo XR",
+    "dosage": "5mg/1000mg",
+    "form": "Tablet",
+    "quantity": 30,
+    "prices": {
+      "costplus": 45.99,
+      "goodrx": 89.99,
+      "trumprx": 181.59,
+      "retail": 599.72
+    },
+    "savings": {
+      "costplus": 553.73,
+      "goodrx": 509.73,
+      "trumprx": 418.13
+    }
+  },
+  {
+    "name": "Prempro",
+    "dosage": "0.625mg/2.5mg",
+    "form": "Tablet",
+    "quantity": 30,
+    "prices": {
+      "costplus": 29.99,
+      "goodrx": 74.99,
+      "trumprx": 98.84,
+      "retail": 254.30
+    },
+    "savings": {
+      "costplus": 224.31,
+      "goodrx": 179.31,
+      "trumprx": 155.46
+    }
+  },
+  {
+    "name": "Duavee",
+    "dosage": "0.45mg/20mg",
+    "form": "Tablet",
+    "quantity": 30,
+    "prices": {
+      "costplus": 15.99,
+      "goodrx": 39.99,
+      "trumprx": 30.30,
+      "retail": 202.00
+    },
+    "savings": {
+      "costplus": 186.01,
+      "goodrx": 162.01,
+      "trumprx": 171.70
+    }
+  }
+]
